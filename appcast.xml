@@ -3,6 +3,26 @@
     <channel>
         <title>Nib</title>
         <item>
+            <title>2.9.17</title>
+            <pubDate>Mon, 21 Dec 2026 09:07:43 -0800</pubDate>
+            <sparkle:version>202612210841</sparkle:version>
+            <sparkle:shortVersionString>2.9.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p><strong>Nib 2.9.17</strong> &middot; macOS 14 or later</p>
+<ul>
+<li><strong>Clipboard history.</strong> Press ⌃⌥⇧⌘V for your recent dictations and screenshots. Turn on copy history in <strong>Settings → Clipboard</strong> to keep what you copy too, on this Mac only. It replaces Paste Last Dictation.</li>
+<li><strong>Screenshots.</strong> Capture an area, a window or a scrolling page, mark it up, and find it again later. Nib Capture now comes inside Nib; the first time, allow it to record the screen from <strong>Settings → Screenshots</strong>.</li>
+<li>Settings is simpler: <strong>General</strong> shows each feature with a check while it's on, and the "How this works" notes are gone.</li>
+<li>Search Settings for a control, or open <strong>AI Keys &amp; Models → By feature</strong> to see which model each feature uses.</li>
+<li>Choose your preferred microphone order in Dictation. Meetings uses the same list when its microphone is set to Automatic.</li>
+<li>Play or remove individual voice samples in <strong>Meetings → Voices</strong>. Your recordings, notes and transcripts stay intact.</li>
+<li>An alert about a meeting's missing notes can be dismissed. Restore it under <strong>Meetings → Automatic notes → Dismissed alerts</strong>.</li>
+</ul>
+<p><strong>Upgrading from 2.0.1?</strong> Nib will ask whether to enable single-key shortcuts. They stay off until you say yes. You can change your choice in <strong>General → Keyboard</strong>.</p>
+]]></description>
+            <enclosure url="https://mdhanjy.github.io/nib-releases/downloads/Nib-2.9.17-202612210841.zip" length="44304747" type="application/octet-stream" sparkle:edSignature="2tIm9ILOvu0NIRzkkfVbMVUOSAx5j5ybbTGvb38Eof0a9ukcIekemA3igavvN1ZGWDLN7EMB1qce6RKA+sdMAA=="/>
+        </item>
+        <item>
             <title>2.0.1</title>
             <pubDate>Wed, 18 Nov 2026 22:36:42 -0800</pubDate>
             <sparkle:version>202611182228</sparkle:version>
