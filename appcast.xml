@@ -3,6 +3,21 @@
     <channel>
         <title>Nib</title>
         <item>
+            <title>2.9.21</title>
+            <pubDate>Sat, 26 Dec 2026 21:52:27 -0600</pubDate>
+            <sparkle:version>202612262123</sparkle:version>
+            <sparkle:shortVersionString>2.9.21</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p><strong>Nib 2.9.21</strong> · macOS 14 or later</p>
+<ul>
+<li><strong>Calendar.</strong> Recorded meetings and their dots stay visible when your Mac changes time zones. Meetings near midnight move to the correct local day.</li>
+<li><strong>Meeting Sync.</strong> Nib checks for new recordings in the background, fixing a freeze that could interrupt you during sync.</li>
+<li><strong>Meeting notes.</strong> When a meeting has multiple recordings, Nib accounts for pauses and picks a complete transcript over one too short to use.</li>
+<li><strong>AI Keys &amp; Models.</strong> See each feature’s source, model and supported thinking level together. Fallbacks appear directly below the main model.</li>
+</ul>]]></description>
+            <enclosure url="https://mdhanjy.github.io/nib-releases/downloads/Nib-2.9.21-202612262123.zip" length="44819876" type="application/octet-stream" sparkle:edSignature="fX3J1fQhoceS0oF1cadexNCV0QL5LujIZknuhWlYZ+9iqy9MZBQj62aKO5ekTzY5phz0Ifzga2nyHCaXZjFEBQ=="/>
+        </item>
+        <item>
             <title>2.9.17</title>
             <pubDate>Mon, 21 Dec 2026 09:07:43 -0800</pubDate>
             <sparkle:version>202612210841</sparkle:version>
